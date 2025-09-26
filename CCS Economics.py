@@ -3,18 +3,6 @@ ccs_storage_vr273q.py
 
 Static CO2 storage calculator + Monte Carlo uncertainty + histogram.
 
-Instructions:
-1. Save this file in your project root (e.g. C:/Users/91807/IdeaProjects/untitled12/ccs_storage_vr273q.py).
-   DO NOT save it inside any site-packages directory.
-2. Run with the Python interpreter configured in IntelliJ.
-
-Dependencies:
-- numpy
-- matplotlib
-
-(If you already had numpy/matplotlib installed, this will run directly.
- If not, IntelliJ offers a quick way to install them into your virtualenv via the
- Project Interpreter settings — but that is the only external step.)
 """
 
 import os
@@ -147,3 +135,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
